@@ -7,7 +7,7 @@ I build **AI agent systems** and **full-stack web apps**: from multi-agent frame
 - Building a **non-profit's website and admin dashboard**: content management, photo and video galleries, donations, secure admin login
 
 ### ✅ What I've done
-- Built AI agents with **LangGraph, MCP and RAG** that know when to act and when to escalate
+
 - Built backends in **FastAPI** and **Node / Express**, and frontends in **React** and **Next.js**
 - Added **admin authentication and access control** to protect private data
 - Wrote end-to-end tests with **Playwright** and **pytest**
